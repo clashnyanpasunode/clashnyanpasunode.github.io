@@ -141,12 +141,13 @@
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-11-20-free-subscribe-node.htm">「11月20日」最高速度18.9M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a></p>
+        <p>下一个：<a href="/free-nodes/2026-11-22-linux-clash-nyanpasu.htm">「11月22日」最高速度20.6M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 如何通过策略组优化多应用分流？</h5></div>
+    <div class="panel-heading"><h5>Clash 如何实现节点健康监测？</h5></div>
     <div class="panel-body">
-        QuantumultX 可以根据应用类型、端口和协议设置策略组，自动选择最优节点处理不同流量。这样可保证网页浏览、视频播放和游戏访问顺畅，提高整体网络效率。<hr />    </div>
+        Clash 支持定期测速节点延迟和丢包率，将节点状态显示在客户端。结合策略组，可以自动选择健康节点进行访问，避免访问高延迟或失效节点，提高网络稳定性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VMess 的加密方式如何选择？</h5></div>
@@ -154,34 +155,24 @@
         VMess 支持自动加密和 AEAD 加密等多种方式。AEAD 加密更安全且抗重放攻击，适合高安全性需求的网络环境，而普通加密在性能上稍快，但安全性略低。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 如何实现节点订阅自动更新？</h5></div>
-    <div class="panel-body">
-        支持订阅 URL 自动更新节点，程序定期下载并替换旧节点。保证节点列表最新，减少手动维护，提高使用效率和便利性，同时保证网络访问稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 如何实现节点健康监测？</h5></div>
-    <div class="panel-body">
-        Clash 支持定期测速节点延迟和丢包率，将节点状态显示在客户端。结合策略组，可以自动选择健康节点进行访问，避免访问高延迟或失效节点，提高网络稳定性和效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>如何在 Nginx 上为 Vmess/WS 配置反向代理与 TLS？</h5></div>
-    <div class="panel-body">
-        在 Nginx 中配置 HTTPS 站点并将特定路径（如 /ray）反向代理到 V2Ray 的 WebSocket 端口，确保 proxy_set_header 设置正确（Host、X-Real-IP 等）。同时使用 certbot 获取并自动续期 TLS 证书以维护安全。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Nekoray 的内置延迟测试为什么与系统 ping 不同？</h5></div>
     <div class="panel-body">
         客户端的延迟测试通常基于 TCP 或特定探测包，而系统 ping 使用 ICMP，两者网络路径与优先级可能不同。此外，防火墙或服务器对 ICMP 的响应可能被限制，导致测试结果存在差异。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 WebSocket 传输与 TCP 有何区别？</h5></div>
+    <div class="panel-heading"><h5>Hysteria2 多路复用对短连接性能有何提升？</h5></div>
     <div class="panel-body">
-        WebSocket 通过 HTTP 封装 TCP 流量，适合伪装成正常网页请求，增加隐蔽性。相比原生 TCP，可更好地绕过封锁和 DPI 检测，但略增加协议开销。<hr />    </div>
+        多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适合高频短连接场景，如游戏和即时通讯，可提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hysteria2 的多路复用功能有哪些优势？</h5></div>
+    <div class="panel-heading"><h5>Nekoray 如何实现节点订阅自动更新？</h5></div>
     <div class="panel-body">
-        多路复用允许多个请求共享同一 QUIC 连接，减少握手次数和延迟。高并发情况下可以提升吞吐量和稳定性，特别适合短连接频繁请求的应用，如游戏或即时通讯。<hr />    </div>
+        支持订阅 URL 自动更新节点，程序定期下载并替换旧节点。保证节点列表最新，减少手动维护，提高使用效率和便利性，同时保证网络访问稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>QuantumultX 如何通过策略组优化多应用分流？</h5></div>
+    <div class="panel-body">
+        QuantumultX 可以根据应用类型、端口和协议设置策略组，自动选择最优节点处理不同流量。这样可保证网页浏览、视频播放和游戏访问顺畅，提高整体网络效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>如何在 Sing-box 中设置多个 outbound 实现策略路由？</h5></div>
@@ -189,9 +180,19 @@
         在 sing-box 的配置中定义多个 outbound 对象并为 routing 模块配置 rules，将不同目的地或应用流量指向对应 outbound，从而实现分流、负载均衡或故障转移等复杂路由策略。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hysteria2 多路复用对短连接性能有何提升？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的 WebSocket 传输与 TCP 有何区别？</h5></div>
     <div class="panel-body">
-        多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适合高频短连接场景，如游戏和即时通讯，可提高吞吐量和连接稳定性，优化整体网络体验。    </div>
+        WebSocket 通过 HTTP 封装 TCP 流量，适合伪装成正常网页请求，增加隐蔽性。相比原生 TCP，可更好地绕过封锁和 DPI 检测，但略增加协议开销。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>如何在 Nginx 上为 Vmess/WS 配置反向代理与 TLS？</h5></div>
+    <div class="panel-body">
+        在 Nginx 中配置 HTTPS 站点并将特定路径（如 /ray）反向代理到 V2Ray 的 WebSocket 端口，确保 proxy_set_header 设置正确（Host、X-Real-IP 等）。同时使用 certbot 获取并自动续期 TLS 证书以维护安全。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Hysteria2 的多路复用功能有哪些优势？</h5></div>
+    <div class="panel-body">
+        多路复用允许多个请求共享同一 QUIC 连接，减少握手次数和延迟。高并发情况下可以提升吞吐量和稳定性，特别适合短连接频繁请求的应用，如游戏或即时通讯。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -239,16 +240,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-10-29.htm" title="「10月29日」最高速度21M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月29日」最高速度21M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-3.htm" title="「11月3日」最高速度21.7M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「11月3日」最高速度21.7M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-23.htm" title="「10月23日」最高速度18.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月23日」最高速度18.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-10-15.htm" title="「10月15日」最高速度20.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月15日」最高速度20.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-11-5.htm" title="「11月5日」最高速度22.3M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「11月5日」最高速度22.3M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-11-15.htm" title="「11月15日」最高速度19.5M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接">「11月15日」最高速度19.5M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-free-node-subscribe.htm" title="「10月30日」最高速度21.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月30日」最高速度21.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-node-share.htm" title="「10月16日」最高速度20.2M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月16日」最高速度20.2M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-22-node-share.htm" title="「10月22日」最高速度21.8M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月22日」最高速度21.8M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-18-node-share.htm" title="「10月18日」最高速度19.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月18日」最高速度19.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-21.htm" title="「10月21日」最高速度18.8M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月21日」最高速度18.8M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-10-25.htm" title="「10月25日」最高速度18.6M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月25日」最高速度18.6M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-10-20-linux-clash-nyanpasu.htm" title="「10月20日」最高速度22.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月20日」最高速度22.4M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-nyanpasu-2026-11-9.htm" title="「11月9日」最高速度21.4M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接">「11月9日」最高速度21.4M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-free-subscribe-node.htm" title="「11月20日」最高速度18.9M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接">「11月20日」最高速度18.9M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-linux-clash-nyanpasu.htm" title="「11月22日」最高速度20.6M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接">「11月22日」最高速度20.6M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-node-share.htm" title="「10月14日」最高速度20.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「10月14日」最高速度20.5M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-free-node-subscribe.htm" title="「11月2日」最高速度21.9M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接">「11月2日」最高速度21.9M/S，2025年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-30-linux-clash-nyanpasu.htm" title="「11月30日」最高速度21.5M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接">「11月30日」最高速度21.5M/S，2026年Clash Nyanpasu每天更新免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -260,7 +261,7 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
